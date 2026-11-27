@@ -1,0 +1,75 @@
+{
+    "classes": [
+        {
+            "className": "NotesModel",
+            "enums": [
+                {
+                    "isClass": false,
+                    "isFlag": false,
+                    "lineNumber": 19,
+                    "name": "Roles",
+                    "values": [
+                        "IsAddCardRole",
+                        "NoteIdRole",
+                        "TitleRole",
+                        "ContentRole",
+                        "ColorRole",
+                        "CreatedAtRole",
+                        "UpdatedAtRole",
+                        "PreviewImagePathRole",
+                        "ImagesRole",
+                        "SyncStatusRole"
+                    ]
+                }
+            ],
+            "lineNumber": 13,
+            "methods": [
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 40,
+                    "name": "reload",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 16,
+                    "name": "noteCount",
+                    "notify": "countChanged",
+                    "override": false,
+                    "read": "noteCount",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "UNotes::NotesModel",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 43,
+                    "name": "countChanged",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QAbstractListModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "NotesModel.h",
+    "outputRevision": 69
+}

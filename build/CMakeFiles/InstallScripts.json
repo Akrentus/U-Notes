@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/cmake_install.cmake",
+		"/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/src/cmake_install.cmake",
+		"/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

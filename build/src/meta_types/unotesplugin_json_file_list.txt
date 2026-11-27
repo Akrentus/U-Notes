@@ -1,0 +1,6 @@
+/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/src/unotesplugin_autogen/include/../EWIEGA46WW/moc_AuthManager.cpp.json
+/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/src/unotesplugin_autogen/include/../EWIEGA46WW/moc_BackendFacade.cpp.json
+/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/src/unotesplugin_autogen/include/../EWIEGA46WW/moc_DriveClient.cpp.json
+/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/src/unotesplugin_autogen/include/../EWIEGA46WW/moc_LocalDatabase.cpp.json
+/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/src/unotesplugin_autogen/include/../EWIEGA46WW/moc_NotesModel.cpp.json
+/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/src/unotesplugin_autogen/include/../EWIEGA46WW/moc_SyncEngine.cpp.json

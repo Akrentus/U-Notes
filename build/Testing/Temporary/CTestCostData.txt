@@ -1,0 +1,5 @@
+appstreamtest 12 0.000777284
+tst_localdatabase 12 0.00112312
+tst_authparser 11 0.0029967
+tst_syncengine 11 0.00295299
+---

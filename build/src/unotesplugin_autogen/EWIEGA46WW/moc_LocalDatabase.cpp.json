@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "LocalDatabase",
+            "lineNumber": 17,
+            "object": true,
+            "qualifiedClassName": "UNotes::LocalDatabase",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "LocalDatabase.h",
+    "outputRevision": 69
+}

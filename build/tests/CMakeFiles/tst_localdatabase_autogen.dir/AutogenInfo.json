@@ -1,0 +1,128 @@
+{
+	"BUILD_DIR" : "/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/tests/tst_localdatabase_autogen",
+	"CMAKE_BINARY_DIR" : "/home/uventus/.local/share/plasma/plasmoids/U-Notes/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/tests",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/uventus/.local/share/plasma/plasmoids/U-Notes/tests",
+	"CMAKE_EXECUTABLE" : "/usr/bin/cmake",
+	"CMAKE_LIST_FILES" : 
+	[
+		"/home/uventus/.local/share/plasma/plasmoids/U-Notes/tests/CMakeLists.txt"
+	],
+	"CMAKE_SOURCE_DIR" : "/home/uventus/.local/share/plasma/plasmoids/U-Notes",
+	"CROSS_CONFIG" : false,
+	"CXX_MODULE_UNITS" : [],
+	"DEP_FILE" : "/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/tests/tst_localdatabase_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "tst_localdatabase_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"/home/uventus/.local/share/plasma/plasmoids/U-Notes/src/LocalDatabase.h",
+			"Mu",
+			"VNU7RW3YIC/moc_LocalDatabase.cpp",
+			null
+		],
+		[
+			"/home/uventus/.local/share/plasma/plasmoids/U-Notes/src/NoteTypes.h",
+			"Mu",
+			"VNU7RW3YIC/moc_NoteTypes.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/tests/tst_localdatabase_autogen/include",
+	"MOC_COMPILATION_FILE" : "/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/tests/tst_localdatabase_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"QT_CORE_LIB",
+		"QT_NO_CAST_FROM_ASCII",
+		"QT_NO_CAST_FROM_BYTEARRAY",
+		"QT_NO_CAST_TO_ASCII",
+		"QT_NO_DEBUG",
+		"QT_NO_FOREACH",
+		"QT_NO_KEYWORDS",
+		"QT_NO_NARROWING_CONVERSIONS_IN_CONNECT",
+		"QT_NO_URL_CAST_FROM_STRING",
+		"QT_SQL_LIB",
+		"QT_STRICT_ITERATORS",
+		"QT_TESTCASE_BUILDDIR=\"/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/tests\"",
+		"QT_TESTCASE_SOURCEDIR=\"/home/uventus/.local/share/plasma/plasmoids/U-Notes/tests\"",
+		"QT_TESTLIB_LIB",
+		"QT_USE_QSTRINGBUILDER",
+		"_GNU_SOURCE",
+		"_LARGEFILE64_SOURCE"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/tests",
+		"/home/uventus/.local/share/plasma/plasmoids/U-Notes/tests",
+		"/home/uventus/.local/share/plasma/plasmoids/U-Notes/src",
+		"/usr/include/qt6/QtCore",
+		"/usr/include/qt6",
+		"/usr/lib/qt6/mkspecs/linux-g++",
+		"/usr/include/qt6/QtSql",
+		"/usr/include/qt6/QtTest",
+		"/usr/include/c++/16",
+		"/usr/include/c++/16/x86_64-pc-linux-gnu",
+		"/usr/include/c++/16/backward",
+		"/usr/lib/gcc/x86_64-pc-linux-gnu/16/include",
+		"/usr/local/include",
+		"/usr/include"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT",
+		"Q_GADGET_EXPORT",
+		"Q_ENUM_NS",
+		"K_PLUGIN_FACTORY",
+		"K_PLUGIN_CLASS",
+		"K_PLUGIN_FACTORY_WITH_JSON",
+		"K_PLUGIN_CLASS_WITH_JSON"
+	],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/usr/bin/c++",
+		"-std=gnu++20",
+		"-w",
+		"-dM",
+		"-E",
+		"/usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/tests/tst_localdatabase_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 10,
+	"PARSE_CACHE_FILE" : "/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/tests/CMakeFiles/tst_localdatabase_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/usr/lib/qt6/moc",
+	"QT_UIC_EXECUTABLE" : "",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 12,
+	"SETTINGS_FILE" : "/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/tests/CMakeFiles/tst_localdatabase_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"/home/uventus/.local/share/plasma/plasmoids/U-Notes/src/LocalDatabase.cpp",
+			"Mu",
+			null
+		],
+		[
+			"/home/uventus/.local/share/plasma/plasmoids/U-Notes/tests/tst_localdatabase.cpp",
+			"Mu",
+			null
+		]
+	],
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

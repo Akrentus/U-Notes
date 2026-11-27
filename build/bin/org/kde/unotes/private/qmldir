@@ -1,0 +1,8 @@
+module org.kde.unotes.private
+linktarget unotespluginplugin
+optional plugin unotespluginplugin
+classname org_kde_unotes_privatePlugin
+typeinfo unotesplugin.qmltypes
+prefer :/qt/qml/org/kde/unotes/private/
+depends QtQuick
+

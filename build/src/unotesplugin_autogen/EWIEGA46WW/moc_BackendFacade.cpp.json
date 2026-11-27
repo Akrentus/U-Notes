@@ -1,0 +1,234 @@
+{
+    "classes": [
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "BackendFacade",
+            "lineNumber": 19,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "noteId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "isConst": true,
+                    "lineNumber": 37,
+                    "name": "getNote",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "title",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "content",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "color",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "imageFileUrls",
+                            "type": "QVariantList"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 38,
+                    "name": "createNote",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "noteId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "title",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "content",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "color",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 42,
+                    "name": "updateNote",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "noteId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 46,
+                    "name": "deleteNote",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "fileUrl",
+                            "type": "QUrl"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 47,
+                    "name": "stageImageFromUrl",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "noteId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "fileUrl",
+                            "type": "QUrl"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 48,
+                    "name": "attachImageToNote",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "noteId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "attachmentId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 49,
+                    "name": "removeImageFromNote",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "lineNumber": 50,
+                    "name": "syncNow",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 8,
+                    "lineNumber": 51,
+                    "name": "logoutAndReset",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 24,
+                    "name": "auth",
+                    "override": false,
+                    "read": "auth",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "UNotes::AuthManager*",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 25,
+                    "name": "sync",
+                    "override": false,
+                    "read": "sync",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "UNotes::SyncEngine*",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "lineNumber": 26,
+                    "name": "notesModel",
+                    "override": false,
+                    "read": "notesModel",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "UNotes::NotesModel*",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "lineNumber": 27,
+                    "name": "storagePath",
+                    "override": false,
+                    "read": "storagePath",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "UNotes::BackendFacade",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "BackendFacade.h",
+    "outputRevision": 69
+}

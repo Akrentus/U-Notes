@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Uventus"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Modern sticky notes widget synced with Google Drive",
+        "Description[ru]": "Современный виджет заметок с синхронизацией через Google Drive",
+        "EnabledByDefault": true,
+        "Icon": "knotes",
+        "Id": "org.kde.plasma.unotes",
+        "License": "GPL-3.0-or-later",
+        "Name": "U-Notes",
+        "Name[ru]": "U-Notes"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,12 @@
+-I
+/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/bin
+-I
+/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/bin/org/kde/unotes/private
+-I
+/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/bin
+-I
+/usr/lib/qt6/qml
+--resource
+/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/src/.qt/rcc/qmake_org_kde_unotes_private.qrc
+--module
+org.kde.unotes.private

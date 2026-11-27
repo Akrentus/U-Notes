@@ -1,0 +1,31 @@
+{
+    "classes": [
+        {
+            "className": "IDriveClient",
+            "lineNumber": 25,
+            "object": true,
+            "qualifiedClassName": "UNotes::IDriveClient",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "className": "DriveClient",
+            "lineNumber": 56,
+            "object": true,
+            "qualifiedClassName": "UNotes::DriveClient",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "fullyQualifiedName": "UNotes::IDriveClient",
+                    "name": "IDriveClient"
+                }
+            ]
+        }
+    ],
+    "inputFile": "DriveClient.h",
+    "outputRevision": 69
+}

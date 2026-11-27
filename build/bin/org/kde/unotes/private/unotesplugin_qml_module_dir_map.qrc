@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/org/kde/unotes/private">/home/uventus/.local/share/plasma/plasmoids/U-Notes/build/bin/org/kde/unotes/private</file>
+
+  </qresource>
+</RCC>
